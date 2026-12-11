@@ -1,7 +1,8 @@
 // import React from 'react';
-import Image1 from '../assets/women.png';
+import Image1 from '../assets/mens.png';
 import Image2 from '../assets/Sale.png';
-import Image3 from '../assets/shopping.png';
+import Image3 from '../assets/women.png';
+
 import { useRef } from 'react';
 
 // import React, { useState , useEffect } from 'react';
@@ -10,19 +11,19 @@ const ImagesList = [
     {
         id:1,
         img: Image1,
-        title:"Upto 50% off on all Men's Wear",
+        title:"Upto 30% off on all Men's Wear",
         description:"If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text.",
     },
     {
         id:2,
         img:Image2,
-        title:"Upto 70% off on all Products Sale",
+        title:"Upto 50% off on all Products Sale",
         description:"If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text."
     },
     {
         id:3,
         img:Image3,
-        title:"Upto 30% off on all Sale Women wear",
+        title:"Upto 70% off on all Sale Women wear",
         description:"If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text."
     }
 ]
@@ -50,10 +51,10 @@ const Hero = () => {
 
         if (!ImagesList) return;
 
-        const cardWidth = ImagesList.offsetWidth + 20;
+        const cardWidth = ImagesList.offsetWidth + 5;
 
         slider.scrollBy({
-            left: direction * cardWidth * 2,
+            left: direction * cardWidth * 1,
             behavior :"smooth",
         });
 
@@ -81,7 +82,12 @@ const Hero = () => {
             </button>
         <div 
             ref={sliderRef}
-            className=" flex gap-5 overflow-x-auto scroll-smooth scroll scrollbar-hide ">
+            className="w-[80%]  flex gap-5 h-84 overflow-x-auto  overflow-y-hidden scroll-smooth scroll scrollbar-hide "
+            data-aos="fade-up"
+            data-aos-duration="500"
+            data-aos-dela="300"
+
+            >
            
 
                  {
@@ -97,7 +103,7 @@ const Hero = () => {
                             <div  className="grid grid-cols-1 sm:grid-cols-2">
                                 {/*text contain section */}
                                 <div className="flex flex-col justify-between gap-4 pt-12 sm:pt-0 text-center sm:text-left order-2 sm:order-1  relative z-10">
-                                <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold">{data.title}</h1>
+                                <h1 className="text-5xl sm:text-6xl lg:text-6xl font-bold">{data.title}</h1>
                                 <p className="text-sm">{data.description}</p>
 
                                 <div>
@@ -109,7 +115,7 @@ const Hero = () => {
                                 <div className="order-1 sm:order-2">
                                     <div className="relative z-10">
                                         <img src={data.img} alt=""
-                                         className="w-[300px] h-[300px]  sm:h-[450px]  sm:scale-125 object-contain mx-auto transition-all duration-700"/>
+                                         className="w-[400px] h-[400px]  sm:h-[450px]  sm:scale-125 object-contain mx-auto transition-all duration-700"/>
                                     </div>
                             </div>
 
