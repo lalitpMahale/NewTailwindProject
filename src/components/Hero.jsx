@@ -1,5 +1,5 @@
 // import React from 'react';
-import Image1 from '../assets/mens.png';
+import Image1 from '../assets/Mens.png';
 import Image2 from '../assets/Sale.png';
 import Image3 from '../assets/women.png';
 
