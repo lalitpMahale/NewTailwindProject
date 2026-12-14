@@ -1,7 +1,7 @@
 import React from 'react'
 import footerLogo from '../assets/Logo.png'
 import Banner from '../assets/OrangeWaves.png';
-import { FaInstagram ,FaFacebook, FaMobile} from 'react-icons/fa';
+import { FaInstagram ,FaFacebook } from 'react-icons/fa';
 import { FaLinkedin, FaLocationArrow, FaMobileScreen } from 'react-icons/fa6';
 
 
