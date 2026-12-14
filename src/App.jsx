@@ -12,10 +12,20 @@ import Banner from './components/Banner.jsx';
 import Subscribe from './components/Subscribe.jsx';
 import Testimonials from './components/Testimonials.jsx';
 import Footer from './components/Footer.jsx';
+import Popup from './components/Popup.jsx';
 
 
 function App() {
   // const [count, setCount] = useState(0)
+
+
+  const [orderPopup, setOrderPopup] = React.useState(false);
+
+  const handleOrderPopup = () => {
+    setOrderPopup(!orderPopup);
+  } 
+
+  
   React.useEffect(() => {
     AOS.init({
       offset: 100,
@@ -34,7 +44,7 @@ function App() {
   return (
 
     <>
-        <Navbar/>
+        <Navbar  handleOrderPopup={ handleOrderPopup }/>
         <Hero/>
         <Products/>
         <Banner/>
@@ -42,7 +52,7 @@ function App() {
         <Products/>
         <Testimonials/>
         <Footer/>
-
+        <Popup orderPopup={orderPopup}  setOrderPopup={ setOrderPopup }/>
         
 </>
   )

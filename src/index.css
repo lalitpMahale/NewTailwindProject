@@ -10,3 +10,20 @@
 ::-webkit-scrollbar {
     display: none;
 }
+
+
+@import "tailwindcss";
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-40%);
+  }
+}
+
+.animate-scroll {
+  animation: scroll 10s linear infinite;
+}

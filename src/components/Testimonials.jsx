@@ -93,17 +93,20 @@ const Testimonials = () => {
     <p className="text-xs text-gray-400">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Suscipit ipsum sequi sed itaque et aspernatur incidunt. </p>
 </div>
         </div>
-     <div className='flex px-6'>
+   
+    <div data-aos='zoom-in' className='overflow-hidden w-full py-10'>
+
+         <div className='flex w-[auto] animate-scroll hover:[animation-play-state:paused] gap-5 '>
         {/* testomonial cards */}
         
         {/* <Slider {...settings}> */}
             {
         testimonialsData.map((item) =>(
                     <div key={item.id}
-                        className='flex-justify w-[auto]  shadow-lg py-8 px-6 gap-2 rounded-xl'
+                        className='min-w-[250px] h-[300px] p-5 snap-start  bg-white    shadow-lg py-8 px-6 gap-2 rounded-xl'
                     >
                         <div  className=''>
-                            <div>
+                            <div className='flex justify-center'>
                                 <img src={item.img } alt=''
                                 className='rounded-full w-20 h-20'/>
                             </div>
@@ -118,6 +121,10 @@ const Testimonials = () => {
                 }
         {/* </Slider> */}
      </div>
+    </div>
+    
+
+
       </div>
     
   )

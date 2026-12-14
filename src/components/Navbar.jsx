@@ -48,7 +48,7 @@ const DropDownCaret=[
     },
 ]
 
-const Navbar = () => {
+const Navbar = ({ handleOrderPopup }) => {
   return (
     <div className="shadow-md bg-white dark:bg-gray-900 dark:text-white">
     <div className="bg-orange-200 py-3 sm:py-0 ">
@@ -70,7 +70,8 @@ const Navbar = () => {
             </div>
             {/*Order Button*/}
 
-            <button className="bg-orange-400 transition-all duration-200 dark:text-white py-1 px-4 rounded-full flex items-center gap-3 group-hover:bg-active" onClick={()=> alert("Ordering not available yet ")}>
+            <button 
+            className="bg-orange-400 transition-all duration-200 dark:text-white py-1 px-4 rounded-full flex items-center gap-3 group-hover:bg-active" onClick={()=> handleOrderPopup()}>
                 <span className="group-hover:border border-active">Order</span>
                 <FaCartShopping/>
             </button>
