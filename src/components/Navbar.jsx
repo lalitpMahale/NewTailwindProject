@@ -50,7 +50,7 @@ const DropDownCaret=[
 
 const Navbar = ({ handleOrderPopup }) => {
   return (
-    <div className="shadow-md bg-white dark:bg-gray-900 dark:text-white">
+    <div className="shadow-md bg-white text-black">
     <div className="bg-orange-200 py-3 sm:py-0 ">
         {/*upper Navbar*/}
         <div className="container flex justify-between items-center">
@@ -61,11 +61,11 @@ const Navbar = ({ handleOrderPopup }) => {
                 </a>
             </div>
             {/*search bar and other button*/}
-            <div className=" realtive group hidden sm:block">
+            <div className=" relative group hidden sm:block">
                 <input type="text" placeholder="Search..."
-                className="w-[200px] sm:w-[200px] group-hover:w-[300px] transition-all duration-100 rounded-full border border-gray-300  px-2 py-1 focus:outline-none focus:shadow-outline focus:border-primary"/>
+                className="w-[200px] sm:w-[200px] group-hover:w-[300px] transition-all duration-300 rounded-full border border-gray-300  px-2 py-1 focus:outline-none focus:shadow-outline focus:border-primary"/>
                 <IoMdSearch
-                className="text-gray-500 group-hover:text-primary absolute top-1 translate-y-1/2 translate-x-12" />
+                className="text-gray-500 group-hover:text-primary absolute right-3 top-1/2 -translate-y-1/2 translate-x-1/2 text-xl" />
 
             </div>
             {/*Order Button*/}
@@ -103,7 +103,7 @@ const Navbar = ({ handleOrderPopup }) => {
 
         {/*Simple dropdoun*/}
 
-        <li className="group relative cursor-pointer">
+        <li className="group relative cursor-pointer z-50">
             <a href="#"
                className="flex items-center gap-[2px] py-2 hover:text-[#00DC82]">
                 Trending Products
