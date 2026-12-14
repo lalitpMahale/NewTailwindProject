@@ -103,7 +103,7 @@ function Products() {
       {/* Body section  */}
 
     <div className="w-[80%] m-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 place-item-center gap-2 ">
+        <div className="grid grid-cols-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 place-item-center gap-4 ">
             {/* Card section */}
             {
                 ProductsData.map((item)=>(
@@ -113,7 +113,7 @@ function Products() {
                      
                     >
                         <img src={item.img}
-                        className="h-[320px]  w-[350px] boject-cover rounded-md"></img>
+                        className="h-[260px]  w-[340px] boject-cover rounded-md"></img>
 
                         <div >
                             <h1 className="font-semibold">{item.title}</h1>

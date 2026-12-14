@@ -53,7 +53,7 @@ const Footer = () => {
             {/* footer link */}
             <div className='grid grid-cols-2 sm:grid-cols-3 gap-4 '>
                 <div>
-                    <div className='py-8 px-3'>
+                    <div className='w-[300px] py-8 px-6'>
                             <h1 className='sm:text-2xl text-xl
                             font-bold sm: text-justify mb-3'>
                                 Important Links
@@ -80,7 +80,7 @@ const Footer = () => {
 
             <div className='grid grid-cols-2 sm:grid-cols-3 gap-4'>
                 <div>
-                    <div className='py-8 px-3'>
+                    <div className='w-[300px] py-8 px-6'>
                             <h1 className='sm:text-2xl text-xl
                             font-bold sm:text-left text-justify mb-3'>
                                  Links
@@ -105,9 +105,9 @@ const Footer = () => {
                 </div>
  {/* social link */}
 
-                <div className='grid grid-cols-2 sm:grid-cols-4 gap-4'>
-                      <div className='py-8 px-2'>
-                    <div className='flex items-centor gap-3 mt-6'>
+                <div className='w-[500px] grid grid-cols-2 sm:grid-cols-4 gap-4'>
+                      <div className='py-2 px-2'>
+                    <div className='flex items-centor gap-4 mt-6'>
                         <a href='#'>
                             <FaInstagram className='text-3xl'/>
                         </a>
@@ -121,12 +121,12 @@ const Footer = () => {
                         </a>
                     </div>
                     <div className='mt-6'>
-                        <div className='flex items-center gap-3 mt-3'>
-                                <FaLocationArrow className='text-3xl'/>
+                        <div className='w-[200px] flex items-center gap-4 mt-3'>
+                                <FaLocationArrow className='text-2xl'/>
                                 <p>Noida, Uttar Pradesh</p>
                         </div>
-                        <div className='flex items-center gap-3 mt-3'>
-                                <FaMobileScreen className='text-3xl '/>
+                        <div className=' w-[200px] flex items-center gap-4 mt-4'>
+                                <FaMobileScreen className='text-2xl'/>
                                 <p>+91 123456789</p>
                         </div>
                     </div>

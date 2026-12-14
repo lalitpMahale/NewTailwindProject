@@ -101,7 +101,7 @@ const Navbar = ({ handleOrderPopup }) => {
             ))
         }
 
-        {/*Simple dropdoun*/}
+        {/*Simple dropdown*/}
 
         <li className="group relative cursor-pointer z-50">
             <a href="#"
